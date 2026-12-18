@@ -1,14 +1,17 @@
-# PawsomeVencord
+# [<img src="https://raw.githubusercontent.com/enzomtpYT/PawsomeVencord/refs/heads/main/browser/icons/icon-256.png" width="40" align="left" alt="PawsomeVencord">](https://github.com/enzomtpYT/PawsomeVencord) PawsomeVencord
+
+[![Equibop](https://img.shields.io/badge/Pawtop-grey?style=flat)](https://github.com/enzomtpYT/Pawtop)
+[![Tests](https://github.com/enzomtpYT/PawsomeVencord/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/enzomtpYT/PawsomeVencord/actions/workflows/test.yml)
+[![Discord](https://img.shields.io/discord/915175951514599424.svg?color=768AD4&label=Discord&logo=discord&logoColor=white)](https://discord.gg/w9jVtzNx4c)
 
 ## Note, this is an unofficial fork of equicord. This repo might be behind the main repo at times.
 
-- Not to mention that this fork is pretty much only being maintained by 2 people LOL
-
-![](https://img.shields.io/github/package-json/v/enzomtpYT/PawsomeVencord?style=for-the-badge&logo=github&logoColor=d3869b&label=&color=1d2021&labelColor=282828)
+![](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FenzomtpYT%2FPawsomeVencord%2Fmain%2Fpackage.json&query=%24.version&label=&prefix=v&color=1d2021&labelColor=282828&style=for-the-badge&logo=github&logoColor=d3869b)
 
 PawsomeVencord is a fork of [Equicord](https://github.com/equicord/equicord), with over 300+ plugins.
 
-You can join our [discord server](https://discord.gg/w9jVtzNx4c) for commits, changes, chat or even support.
+> [!NOTE]
+> Equicord is being rewritten for Discord Phoenix and will replace this codebase. Updates are posted first in their [Discord](https://discord.com/channels/1173279886065029291/1173361092198662164), then on [equicord.org/news](https://equicord.org/news). I will start to work on PawsomeVencord Phoenix when Phoenix releases publicly.
 
 ### Included Plugins
 
@@ -107,13 +110,7 @@ pnpm inject
 
 Build PawsomeVencord for web:
 
-```shell
-pnpm buildWeb
-```
-
 After building PawsomeVencord's web extension, locate the appropriate ZIP file in the `dist` directory and follow your browser’s guide for installing custom extensions, if supported.
-
-Note: Firefox extension zip requires Firefox for developers
 
 ## Credits
 
@@ -128,9 +125,9 @@ Vencord is not connected to PawsomeVencord and as such, all donation links go to
 <details>
 <summary>Using PawsomeVencord violates Discord's terms of service</summary>
 
-Client modifications are against Discord’s Terms of Service.
+Client modifications are against Discord's Terms of Service.
 
-However, Discord is pretty indifferent about them and there are no known cases of users getting banned for using client mods! So you should generally be fine if you don’t use plugins that implement abusive behaviour. But no worries, all inbuilt plugins are safe to use!
+However, Discord is pretty indifferent about them and there are no known cases of users getting banned for using client mods! So you should generally be fine if you don't use plugins that implement abusive behaviour. But no worries, all built-in plugins are safe to use!
 
 Regardless, if your account is essential to you and getting disabled would be a disaster for you, you should probably not use any client mods (not exclusive to PawsomeVencord), just to be safe
 
