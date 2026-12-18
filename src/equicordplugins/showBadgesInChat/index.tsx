@@ -72,7 +72,7 @@ function CheckBadge({ badge, author }: { badge: string; author: User; }): JSX.El
                         className={roleIcon}
                         name="PawsomeVencord Contributor"
                         size={20}
-                        src={"https://raw.githubusercontent.com/enzomtpYT/PawsomeVencord/refs/heads/main/browser/icon.png"}
+                        src={"https://raw.githubusercontent.com/enzomtpYT/PawsomeVencord/refs/heads/main/browser/icons/icon-256.png"}
                     />
                 </span>
             ) : null;
